@@ -1,0 +1,75 @@
+body {
+margin: 20px auto;
+padding: 25px;
+border: 3px solid #9d4edd;
+border-radius: 15px;
+min-height: 70px;
+font-size: 1.6rem;
+background-color: rgb(100, 243, 164);
+backdrop-filter: blur(4px);
+box-shadow: 0 0 15px #9d4edd;
+transition: background-color 0.5s ease, transform 0.3s;
+}
+
+
+#spellArea:hover {
+transform: scale(1.02);
+}
+
+
+button {
+margin: 10px;
+padding: 12px 25px;
+font-size: 1rem;
+cursor: pointer;
+border: none;
+border-radius: 10px;
+background: #9d4edd;
+color: white;
+box-shadow: 0 0 10px #9d4edd;
+transition: 0.3s ease;
+}
+
+
+button:hover {
+background: #c77dff;
+box-shadow: 0 0 15px #c77dff;
+}
+
+
+#ingredientsList {
+margin-top: 20px;
+list-style: none;
+padding: 0;
+}
+
+
+#ingredientsList li {
+font-size: 1.2rem;
+margin: 5px 0;
+text-shadow: 0 0 5px #c77dff;
+}
+```css
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+padding: 20px;
+}
+
+
+#spellArea {
+width: 80%;
+margin: 20px auto;
+padding: 20px;
+border: 2px solid black;
+min-height: 60px;
+font-size: 1.5rem;
+}
+
+
+button {
+margin: 10px;
+padding: 10px 20px;
+font-size: 1rem;
+cursor: pointer;
+}
